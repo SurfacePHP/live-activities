@@ -1,0 +1,31 @@
+name: SurfaceLiveActivities
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+    CURRENT_PROJECT_VERSION: "1"
+    MARKETING_VERSION: "1.0"
+targets:
+  SurfaceLiveActivities:
+    type: framework
+    platform: iOS
+    sources: [Bridge.swift, Shared.swift]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.surfacephp.liveactivities.bridge
+        GENERATE_INFOPLIST_FILE: YES
+  SurfaceLiveActivitiesExtension:
+    type: app-extension
+    platform: iOS
+    sources: [Extension.swift, Shared.swift]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: "$(APP_ID).liveactivities"
+    info:
+      path: Extension.plist
+      properties:
+        CFBundleDisplayName: LiveActivities
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
