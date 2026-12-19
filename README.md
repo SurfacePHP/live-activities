@@ -1,5 +1,8 @@
 # LiveActivities
 
+Android uses an ongoing progress notification. Request notification permission before starting.
+Save the returned ID to update or cancel the notification. A dismissed notification cannot be updated.
+
 iOS 17 ActivityKit progress on the Lock Screen and Dynamic Island. Private development package, `composer require surfacephp/live-activities:dev-main`
 after registering this repository as a Composer VCS source. Rebuild the native app.
 
