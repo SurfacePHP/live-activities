@@ -1,6 +1,7 @@
 {
     "name": "surfacephp/live-activities",
     "description": "ActivityKit progress on iOS and ongoing Android progress notifications",
+    "type": "library",
     "license": "MIT",
     "require": {
         "php": "^8.4",
