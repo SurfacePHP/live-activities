@@ -15,6 +15,7 @@
     "extra": {
         "surfacephp": {
             "plugin": "live_activities",
+            "desktopPlatforms": [],
             "android": {
                 "class": "dev.surfacephp.plugins.liveactivities.LiveActivities",
                 "sources": "android",
